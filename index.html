@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Guitar builder</title>
+<meta name="claude:search" content="A custom electric guitar configurator. Pick a body shape, woods, finish, neck, frets, inlays, nut, tuners, pickups, pots and bridge, and a realistic 3D guitar updates at once. Turn it to see front and back, watch the estimated price, then request a quote. Light studio look. Also called a guitar builder or guitar customizer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Design your own custom electric guitar and see it update as you choose.">
+<link rel="stylesheet" href="styles.css">
+<link rel="modulepreload" href="src/model.js">
+</head>
+<body>
+<header>
+  <h1 id="title">Guitar builder</h1>
+  <div class="tools">
+    <button id="undo" type="button"></button>
+    <button id="redo" type="button"></button>
+    <button id="surprise" type="button"></button>
+    <button id="share" type="button"></button>
+  </div>
+</header>
+<main>
+  <section id="stage" aria-label="Your guitar">
+    <div id="flat" role="img"></div>
+    <div id="solid"></div>
+    <p id="hint"></p>
+    <p id="note" role="status"></p>
+    <div class="views">
+      <div class="sides" role="group" aria-label="Side"><button id="front" type="button" aria-pressed="true"></button><button id="back" type="button" aria-pressed="false"></button></div>
+      <button id="whole" type="button"></button>
+      <button id="out" type="button">−</button>
+      <button id="in" type="button">+</button>
+    </div>
+  </section>
+  <nav id="steps" role="tablist" aria-label="Parts"></nav>
+  <section id="panel" role="tabpanel" tabindex="-1"></section>
+</main>
+<footer>
+  <p id="price"></p>
+  <button id="previous" type="button"></button>
+  <button id="next" type="button" class="main"></button>
+</footer>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
